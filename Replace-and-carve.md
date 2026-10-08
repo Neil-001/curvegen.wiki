@@ -1,4 +1,4 @@
-Both toggles are in the bottom bar of the generator.
+Both toggles are in the bottom bar of the full menu. While a hologram is out, **H** switches Replace and **J** switches Carve.
 
 ## Replace
 
@@ -11,7 +11,16 @@ Carve clears existing blocks from the space the shape encloses:
 - inside a thin or thick ellipse
 - above a "fill under" equation
 - below a "fill over" equation
+- inside a hollow ellipsoid
+- inside the tube of a hollow torus
+- above a 3D equation filled below its surface, or below one filled above it
 
-Filled ellipses, lines and Bézier curves don't carve. The preview shows the blocks that will be cleared in red.
+Filled ellipses, ellipsoids and toruses don't carve. Neither do lines, Bézier curves, Bézier surfaces or a 3D equation drawn as a surface, because they enclose nothing.
 
-[Undo](Placing-and-undo#undo) restores carved blocks. Exported schematics don't include carving.
+The hologram shows the blocks that will be cleared in red.
+
+[Undo](Placing-and-undo#undo-and-redo) restores carved blocks. Exported schematics don't include carving.
+
+## In version 1
+
+There are no keys for the toggles. Set them in the menu before you press Place.
