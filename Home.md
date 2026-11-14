@@ -25,7 +25,7 @@ The [README](https://github.com/Neil-001/curvegen#quick-tour) has the quick tour
 
 ## Versions
 
-These pages describe version 3. It adds painting, patterns, holes, mixes, gradients and hollow 3D curves, and keeps the Blocks tab's choices when you restart the game. Chroma Studio 1.2 or newer is optional, and adds gradients, palettes, patterns from pictures and its colour matching.
+These pages describe version 3, which is out for Minecraft 26.3, 26.2, 1.21.11, and 1.21 and 1.21.1. It adds painting, patterns, holes, mixes, gradients and hollow 3D curves, and keeps the Blocks tab's choices when you restart the game. Chroma Studio 1.2 or newer is optional, and adds gradients, palettes, patterns from pictures and its colour matching.
 
 Version 2 added the 3D shapes, the hologram you edit in the world, the radial menu and the settings screen. It has everything on these pages except what version 3 adds.
 
