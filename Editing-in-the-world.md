@@ -1,4 +1,4 @@
-In version 2, a shape appears in your world as a translucent hologram inside a box. You resize and bend it there, and the blocks update as you go. Version 1 has no editor: you set the shape up in the menu and then place it.
+Since version 2, a shape appears in your world as a translucent hologram inside a box. You resize and bend it there, and the blocks update as you go. Version 1 has no editor: you set the shape up in the menu and then place it.
 
 ## Starting a shape
 
@@ -64,14 +64,32 @@ The [[Settings]] page says how to change the hold time.
 
 With a hologram out, **V** opens these wedges:
 
-- **Shape options** has the shape's own settings, such as fill, thickness or the equation. Scroll over a wedge to change its value without leaving the menu. Letting go on a number opens the number box.
+- **Shape options** has the shape's own settings, such as fill, thickness or the equation, or whether a 3D Bézier curve is [[hollow|Hollow 3D curves]]. Scroll over a wedge to change its value without leaving the menu. Letting go on a number opens the number box.
 - **Blocks** has a wedge for each piece type. Scroll to switch a type on or off. Letting go opens the block picker for it.
+- **Paint** changes how the shape is [[painted|Painting]]. [Below](#paint) lists its wedges.
 - **Presets** opens the [[presets|Presets]] list.
 - **Export** saves a [[schematic|Exporting to Litematica]].
 - **Full menu** opens the menu on **G**.
 - **Place** and **Cancel** do what **Enter** and **Backspace** do.
 
-With no hologram, **Last shape** brings back the one you last placed or cancelled, where it was.
+With no hologram, **Last shape** brings back the one you last placed or cancelled, where it was. **Capture** starts [capturing a pattern](Patterns#capturing-a-pattern-from-the-world) from blocks in the world.
+
+### Paint
+
+The Paint wedge's page starts with **Source** and **Choose**, and the rest follow the source:
+
+| Source | Wedges |
+|---|---|
+| Pattern | **Turn**, **Slide along**, **Slide across**, **Size** and **Mirror** |
+| Mix | The same wedges, greyed out, because a mix places blocks by where they are |
+| Gradient | **Direction**, **Reverse** and **Edges** |
+| Off | The pattern's wedges, greyed out |
+
+**Choose** opens the pattern library, the mix chooser or the gradient chooser, whichever the source needs. Choosing a pattern turns paint on. Scroll over a wedge to change it, and the hologram repaints without working the shape out again. **Z** undoes paint changes like any other edit. Scrolling the same wedge several times in a row is one step.
+
+The rest of the paint settings, such as Fit, Mapping, Empty spots and a mix's Layout, are on the [[Paint screen|Painting]].
+
+![The Paint wedge's page for a pattern, over the painted hologram](images/radial-paint.png)
 
 ## The full menu
 

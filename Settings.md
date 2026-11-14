@@ -1,4 +1,4 @@
-Version 2 has a settings screen. Open it with the cogwheel at the top right of the full menu. On Fabric it's also under the mod's entry in [Mod Menu](https://modrinth.com/mod/modmenu), and on NeoForge under the mod list's Config button.
+Since version 2, the mod has a settings screen. Open it with the cogwheel at the top right of the full menu. On Fabric it's also under the mod's entry in [Mod Menu](https://modrinth.com/mod/modmenu), and on NeoForge under the mod list's Config button.
 
 | Setting | What it does | Default |
 |---|---|---|
@@ -19,4 +19,4 @@ Warnings and errors show on screen even with Key hints and Shape info off.
 
 **Key bindings…** opens the game's key binds screen at the mod's keys. **Reset to defaults** puts every setting back.
 
-Settings are saved in `.minecraft/config/curvegen/settings.json`.
+Settings are saved in `.minecraft/config/curvegen/settings.json`. The Blocks tab's choices and the paint settings are kept beside it, as [Painting](Painting#saved-between-games) says.

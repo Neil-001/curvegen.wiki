@@ -16,7 +16,7 @@ Rotate the placement in Litematica if it faces the wrong way.
 
 ## What's left out
 
-The schematic contains only the shape. Litematica won't clear the blocks that [Carve](Replace-and-carve#carve) would.
+The schematic contains only the shape, in its [[painted|Painting]] blocks. A pattern's holes are empty in it, like the space around the shape. Litematica won't clear the blocks that [Carve](Replace-and-carve#carve) would.
 
 ## In version 1
 

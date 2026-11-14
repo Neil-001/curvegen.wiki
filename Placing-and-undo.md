@@ -7,11 +7,15 @@ Placing needs operator permissions (level 2), the same as `/setblock`. In single
 - **With the mod on the server**, or in singleplayer, the blocks go to the server in batches and appear at once. The server checks your permissions.
 - **On a server without the mod**, the mod falls back to `/setblock` commands, 40 per tick, so a large shape takes a while. The server's reply to each command stays out of your chat.
 
+## Painted shapes
+
+A [[painted|Painting]] shape places the blocks its paint chose, as the hologram shows them. A pattern's holes place nothing and clear nothing, even with Replace and Carve on, so whatever was there stays.
+
 ## Undo and redo
 
 With no hologram out, **Z** undoes the last placement and **Y** puts it back. Both need operator permissions. While a hologram is out, the same keys undo and redo edits to it.
 
-Undo puts back every block the placement changed, including blocks that Carve cleared. If a block nearby broke because its support went, such as a torch on a carved wall or sand above a hole, undo puts that back too. It leaves the spot alone if you've built something there since.
+Undo puts back every block the placement changed, including blocks that Carve cleared. Redo places the same painted blocks again. Holes changed nothing, so undo leaves them alone. If a block nearby broke because its support went, such as a torch on a carved wall or sand above a hole, undo puts that back too. It leaves the spot alone if you've built something there since.
 
 Undo doesn't restore the contents of chests or other block entities, and it doesn't remove items that dropped. Be careful placing over them.
 
