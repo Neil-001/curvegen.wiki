@@ -13,9 +13,9 @@ Everything else works. Where something needs Chroma Studio, the mod says so:
 
 - The Paint screen's **Source** skips Gradient, and its tooltip says "Gradient needs Chroma Studio 1.2 or newer." The radial menu's Paint wedge does the same.
 - The mix chooser's **Chroma Studio palettes** heading says "Needs Chroma Studio 1.2 or newer."
-- In the pattern library, the line about dropping a picture is greyed out. Dropping one turns it red and says making a pattern from an image needs Chroma Studio 1.2 or newer.
-- A preset saved with a gradient loads unpainted, saying "Loaded unpainted: needs Chroma Studio 1.2".
+- The box for dropping a picture in the pattern library is greyed out. Dropping one there tells you which version of Chroma Studio you need.
+- A [[preset|Presets]] saved with a gradient loads unpainted, saying "Loaded unpainted: needs Chroma Studio 1.2".
 
 ![The Source tooltip without Chroma Studio, ending "Gradient needs Chroma Studio 1.2 or newer."](images/no-chroma-source.png)
 
-Patterns already made from pictures still paint without Chroma Studio. Colours are then matched as **Match a colour…** always has matched them.
+A [[pattern made from a picture|Patterns]] still works without Chroma Studio. It uses the [colours from your resource packs](Resource-packs-and-modded-blocks#resource-packs).

@@ -2,7 +2,7 @@ Both toggles are in the bottom bar of the full menu. While a hologram is out, **
 
 ## Replace
 
-With Replace on, the shape overwrites whatever is in its way. With it off, the shape only goes into air and replaceable blocks like grass, water and snow layers, so existing builds stay as they are.
+With Replace on, the shape overwrites whatever is in its way. With it off, the shape only goes into air and replaceable blocks like grass, water and snow layers, so a fern can give way to the shape and a stone block stays put.
 
 ## Carve
 
@@ -18,7 +18,9 @@ Carve clears existing blocks from the space the shape encloses:
 
 Filled ellipses, ellipsoids and toruses don't carve. Neither do lines, solid Bézier curves, Bézier surfaces or a 3D equation drawn as a surface, because they enclose nothing.
 
-The hologram shows the blocks that will be cleared in red.
+The hologram shows the blocks that will be cleared in red. Carve clears them even with Replace off.
+
+In [[Axiom]], the selection and tool masks also apply to the blocks the shape would clear.
 
 ## Holes
 

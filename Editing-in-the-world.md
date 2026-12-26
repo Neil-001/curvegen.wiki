@@ -6,6 +6,8 @@ Hold **V** to open the radial menu. Point at **2D shapes** or **3D shapes** and 
 
 The hologram appears at the block you're looking at and stays there. An upright 2D shape faces you. One hologram can be out at a time.
 
+If you're using the Curve Generator tool in [[Axiom]], the mouse buttons and keys are different.
+
 ## Box handles
 
 The box has a handle in the middle of each face, on each edge and at each corner. Look at a handle so it lights up, hold the left mouse button and look where it should go.
@@ -24,7 +26,7 @@ A click only goes to the hologram when a handle is lit. Otherwise it does what i
 
 A Bézier curve or surface has a handle on every control point. Drag them like box handles. A 2D curve's points stay in its plane. A 3D point moves in the plane facing you, with scrolling for the third axis. Dragging a point past the box grows the box.
 
-Points move freely. Turn on **Snap** in the shape's options to move them in half blocks.
+Points move freely. Turn on **Snap** in the radial menu's **Shape options**, or **Snap to half blocks** in the full menu, to move them in half blocks.
 
 | Action | What it does |
 |---|---|
@@ -65,12 +67,14 @@ The [[Settings]] page says how to change the hold time.
 With a hologram out, **V** opens these wedges:
 
 - **Shape options** has the shape's own settings, such as fill, thickness or the equation, or whether a 3D Bézier curve is [[hollow|Hollow 3D curves]]. Scroll over a wedge to change its value without leaving the menu. Letting go on a number opens the number box.
-- **Blocks** has a wedge for each piece type. Scroll to switch a type on or off. Letting go opens the block picker for it.
+- **Blocks** has a wedge for each piece type. Scroll to switch a type on or off. Letting go opens the block picker for it. The **Cushions** and **Placement** wedges set the [cushion colour and where cushions can go](Cushions#placement).
 - **Paint** changes how the shape is [[painted|Painting]]. [Below](#paint) lists its wedges.
 - **Presets** opens the [[presets|Presets]] list.
 - **Export** saves a [[schematic|Exporting to Litematica]].
 - **Full menu** opens the menu on **G**.
 - **Place** and **Cancel** do what **Enter** and **Backspace** do.
+
+Click the arrow in the middle of a page to go back.
 
 With no hologram, **Last shape** brings back the one you last placed or cancelled, where it was. **Capture** starts [capturing a pattern](Patterns#capturing-a-pattern-from-the-world) from blocks in the world.
 
@@ -99,10 +103,22 @@ A 3D shape's picture can be turned by dragging, moved by right-dragging and zoom
 
 Scroll over a number field to change it. In a list of Bézier points, click into the field first, so that scrolling elsewhere still scrolls the list.
 
+### Choosing blocks
+
+Open **Blocks** and click the block beside a piece type. Type part of its name to search, then click a block or use the arrow keys and **Enter**. The switch on the left lets the shape use that piece type or leaves it out. Full blocks are always on. A flat 2D shape leaves out slabs, stairs and [[cushions|Cushions]] because they look like full blocks from above.
+
+**Match a colour…** picks a block of each type for one colour. [[Painting]] lets the colour vary over the shape.
+
+### Smoothness
+
+In 3.2.0, **Smoothness** in the [Blocks tab](Painting#the-paint-screen) sets how closely the pieces follow the curve. At the default of 0%, the shape uses the closest fit. Raise it to favour continuous rows of blocks. For example, a full block can take the place of a single stair that would leave a notch in a row. The percentage above the picture still tells you how far the blocks are from the curve.
+
+The slider is greyed out unless the shape can use slabs, stairs, trapdoors, shelves, fences, panes or walls. You can save its setting with the blocks in a [[preset|Presets]].
+
 ## Large shapes
 
-The blocks are worked out in the background. The box, handles and outline follow you at once, and the blocks catch up a moment later. For most shapes that takes a few hundredths of a second. A 256-block equation drawn as a surface can take several seconds.
+The blocks are worked out in the background. The box, handles and outline follow you at once, and the blocks catch up a moment later. A large equation drawn as a surface can take several seconds.
 
-A 3D shape can be up to 256 blocks along each axis.
+A 2D shape can be up to 400 blocks wide and 400 high, with up to 64 layers. A 3D shape can be up to 256 blocks along each axis.
 
 The hologram draws up to 30,000 blocks. A bigger shape shows only its outline, which you can still edit and place. The [[Settings]] page says how to change the limit. Above a million blocks, a warning tells you placing will take a long time.

@@ -1,18 +1,18 @@
 In version 3, a shape doesn't have to be one block for each piece type. Painting takes its blocks from a pattern, a mix or a gradient, block by block, and still picks slabs, stairs and the other pieces in the same material. Painting never moves a piece: the shape is worked out first, and painting only chooses which block goes in each place.
 
-The one thing paint can change is whether fences, panes and walls attach to the shape's full blocks. That follows what most of the paint's full blocks do, so switching to a pattern of mostly glass, for example, can work the shape out again with its fences joining differently.
+Paint can change whether fences, panes and walls attach to the shape's full blocks. That follows what most of the paint's full blocks do, so switching to a pattern of mostly glass, for example, can work the shape out again with its fences joining differently.
 
 ![A wavy road placed from above: white edge lines, a grey surface and a dashed yellow centre line](images/road-placed.png)
 
 ## The Paint screen
 
-Open the full menu on **G**, go to the **Blocks** tab and press the button at the bottom right of the block list. It names the source in use, such as **Paint: Off…**. With a hologram out, the hologram takes the paint when you close the menu.
+Press **G** and then **Paint…** under the picture. With paint on, the button names the source. If there's too little room under the picture, use the palette icon at the top or the Paint button at the bottom of **Blocks**. If you have a hologram out, it takes your changes when you close the menu.
 
-![The Blocks tab, whose last row holds Match… and Paint: Off…](images/blocks-tab-paint-button.png)
+![The Blocks tab with Smoothness at 50% and the Paint button under the picture](images/blocks-tab-paint-button.png)
 
 The settings are on the left, and the shape's picture on the right shows the paint as they stand. Drag a 3D shape's picture to turn it. **Done** goes back to the full menu.
 
-![The Paint screen painting a Bézier curve with the Two-lane road pattern](images/paint-screen.png)
+![A flat Bézier curve painted with Two-lane road on the Paint screen](images/paint-screen.png)
 
 **Source** chooses what the shape is painted from:
 
@@ -23,9 +23,9 @@ The settings are on the left, and the shape's picture on the right shows the pai
 | Mix | Scatters a set of blocks over the shape in set shares, one at a time or in patches |
 | Gradient | Runs a gradient saved in Chroma Studio across the shape. It needs Chroma Studio 1.2 or newer. |
 
-[[Mixes and gradients]] covers the last two. With Source: Off, the pattern's settings stay on screen, greyed out.
+[[Mixes and gradients]] covers the last two. With **Source** set to **Off**, the pattern's settings stay on screen, greyed out. You can still choose a pattern to turn painting on.
 
-Paint settings are yours rather than the shape's. They stay when you switch shapes or start a new one, and they're kept when you restart the game.
+Paint settings stay when you switch shapes or start a new one, and they're kept when you restart the game. The **Paint** section in [[Axiom]] uses the same settings.
 
 The radial menu's **Paint** wedge changes the most used settings without leaving the world. [Editing in the world](Editing-in-the-world#paint) lists them.
 
@@ -38,11 +38,13 @@ For each block, painting takes the block the pattern, mix or gradient gives that
 3. When the material has no such piece, such as a trapdoor made of stone bricks, the piece takes the block of its type with the closest colour.
 4. If nothing else fits, it takes the Blocks tab's block.
 
-A few rules keep the shape as it was worked out:
+The shape's connections also affect the choice of blocks.
 
 - Fences, panes and walls attach to some full blocks and not to others. A full block that would make them join differently from the rest of the shape is swapped for the Blocks tab's full block, or for the closest colour that joins the same way.
 - Fences come only from those that join the Blocks tab's fence, so wooden fences and nether brick fences never mix.
 - Painting only uses blocks the Blocks tab could offer, so it never places sand, gravel or other blocks that fall.
+
+[[Cushions]] set to **Match blocks** take their colour from the painted block that holds them.
 
 ### One material per colour
 
@@ -56,7 +58,7 @@ These rows belong to Source: Pattern.
 
 | Control | What it does |
 |---|---|
-| The pattern's name | Opens the [[pattern library|Patterns]] to choose one. The square beside it shows its colours. |
+| The pattern's name | Opens the [pattern library](Patterns#the-pattern-library) to choose one. The square beside it shows its colours. |
 | Pattern on | For a 2D shape more than one block deep. **Face** lays the pattern on the side the picture shows. **Edge** runs it along the curve and through the depth. |
 | Mapping | For a 3D shape. **Wrap** lays the pattern round the shape. **From above**, **From the front** and **From the side** lay it flat and carry it straight through. A 3D equation has nothing to wrap round, so it starts from above. |
 | Fit | **Repeat** tiles the pattern both ways. **Repeat along** repeats it along the shape and stretches it once across. **Stretch** covers the shape once. A 2D line or outline, such as a Bézier curve or a thin ellipse, starts on Repeat along, and a filled 2D shape or any 3D shape on Repeat. |
@@ -68,7 +70,11 @@ These rows belong to Source: Pattern.
 
 With Repeat or Repeat along, a pattern runs round a loop without a seam: the size, and the turn if you set one, are nudged a little so a whole number of repeats meets itself. Wrapped round a 3D shape, a turned stripe becomes a spiral. With Stretch, the seam stays where the shape starts.
 
-![Six Paint screens of the Two-lane road on an ellipse: Repeat, Repeat along, Size 2, Turn 45, Mirror on, and Along 3 Across 2](images/fit-size-turn-mirror-slide.png)
+For example, **Repeat along** runs the Two-lane road pattern round an ellipse, with the white lines on the edges. With **Repeat**, a larger size and a turn of 45°, the lines run across the road instead.
+
+![Two-lane road running round the ellipse with Repeat along](images/fit-along.png)
+
+![The same pattern with Repeat, Size 2, Turn 45, Mirror on, Along 3 and Across 2](images/fit-size-turn-mirror-slide.png)
 
 ## Holes
 
@@ -83,26 +89,26 @@ The control is greyed out for a pattern with no empty spots. The bundled **Latti
 
 ![An upright ellipse painted with the Lattice pattern and placed, with empty holes](images/lattice-placed.png)
 
-![The Lattice on a hollow ball, placed with Replace and Carve on. The holes placed and cleared nothing.](images/lattice-dome-placed.png)
+![A hollow ellipsoid painted with Lattice, with the far side visible through the holes](images/lattice-dome-placed.png)
 
 The hologram, the block count, placing, undo and export all leave the holes out.
 
 ## The status line
 
-Under the settings, a line says how painting went, such as "24 of 88 blocks use the closest colour". Hover it to see which piece types they were and why:
+The box under the settings says how many blocks were substituted. In the example below, 24 of the 88 pieces had to use another material. Hover over the box to see which pieces changed and why. The tooltip lists the reasons that apply to your shape.
 
 - **Closest colour, as the material has no such piece**
 - **The Blocks tab's block, as nothing else fits**
 - **The Blocks tab's block, so fences, panes and walls join the same way**
 - how many blocks the pattern's empty spots left open
 
-![The status line's tooltip: 16 trapdoors and 8 panes use the closest colour](images/status-line.png)
+![The Brick road pattern on an ellipse, with 16 trapdoors and 8 panes matched by colour](images/status-line.png)
 
 A pattern made from a picture has only colours, so its line says how many blocks were matched to them instead.
 
 ## Where painting falls short
 
-- **Thin pieces in an odd colour.** Trapdoors, panes, chains and the other thin pieces come in few colours. When none is close, they take whichever is nearest, which can look out of place. The status line's tooltip names them. To fix it, switch that piece type's **Use** off in the Blocks tab. The shape is then built without it.
+- **Thin pieces in an odd colour.** Trapdoors, panes, chains and the other thin pieces come in few colours. When none is close, they take whichever is nearest, which can look out of place. The status line's tooltip names them. To fix it, switch off that piece type in the Blocks tab. The shape is then built without it.
 - **Blocks a gradient can't place.** A gradient can hold blocks painting doesn't place, such as a chain or concrete powder. They take the block with the closest colour. The gradient chooser marks them.
 - **Colour matching.** With Chroma Studio installed, painting matches colours to blocks the way Chroma Studio does by default, whatever you've changed in its own settings. That includes the colours of a pattern made from a picture.
 
@@ -112,10 +118,10 @@ The hologram, the [Count tab](#the-count-tab), [[placing, undo and redo|Placing 
 
 ### The Count tab
 
-With paint on, the full menu's **Count** tab lists each block under its piece type, with its icon and how many, the most used first. Holes aren't counted.
+With paint on, the full menu's **Count** tab lists each block under its piece type, with its icon and how many, the most used first. Holes aren't counted. [[Cushions]] have their own count for each dye colour.
 
-![The Count tab for a painted ellipse: 28 bricks, 7 polished granite and 5 terracotta under Full blocks, then slabs, stairs and trapdoors](images/count-tab-painted.png)
+![The Count tab for an ellipse painted with Brick road, with full blocks, slabs, stairs, trapdoors and shelves](images/count-tab-painted.png)
 
 ## Saved between games
 
-The Blocks tab's block for each piece type, its **Use** toggles and the paint settings, pattern included, are kept when you restart the game. They're in `.minecraft/config/curvegen/blocks.json` and `paint.json`.
+The mod keeps the Blocks tab's choices in `.minecraft/config/curvegen/blocks.json`. These include the switches beside each piece type, [Smoothness](Editing-in-the-world#smoothness) and the [[cushion settings|Cushions]]. The paint settings, including the pattern, are in `paint.json` in the same folder.

@@ -1,6 +1,6 @@
 Press **Export** in the full menu, or choose it in the radial menu, to write the shape to `schematics/curvegen_<kind>_<date>.litematic` in your game folder. Exporting doesn't need any permissions.
 
-Load the file from Litematica's Load Schematics menu.
+Load the file from Litematica's Load Schematics menu. In [[Axiom]], choose **File** → **Import Schematic...**.
 
 ## Which way the shape faces
 
@@ -14,9 +14,13 @@ With no hologram, the full menu exports the shape as its picture shows it:
 
 Rotate the placement in Litematica if it faces the wrong way.
 
+## Cushions
+
+In 3.2.0, the schematic stores [[cushions|Cushions]] as entities, with their positions and colours. It includes all the shape's cushions, even ones the hologram skips because another block is in the way. Include entities when pasting the schematic to get the cushions too.
+
 ## What's left out
 
-The schematic contains only the shape, in its [[painted|Painting]] blocks. A pattern's holes are empty in it, like the space around the shape. Litematica won't clear the blocks that [Carve](Replace-and-carve#carve) would.
+The schematic uses the same [[painted blocks|Painting]] as the shape. A pattern's holes are empty in it, like the space around the shape. Litematica won't clear the blocks that [Carve](Replace-and-carve#carve) would.
 
 ## In version 1
 

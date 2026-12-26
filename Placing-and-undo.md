@@ -5,7 +5,15 @@ Press **Enter** to place the hologram, or choose **Place** in the radial menu. *
 Placing needs operator permissions (level 2), the same as `/setblock`. In singleplayer, that means cheats must be on. Without them you can still edit a shape and [[export|Exporting to Litematica]] it, and the hologram tells you why it won't place.
 
 - **With the mod on the server**, or in singleplayer, the blocks go to the server in batches and appear at once. The server checks your permissions.
-- **On a server without the mod**, the mod falls back to `/setblock` commands, 40 per tick, so a large shape takes a while. The server's reply to each command stays out of your chat.
+- **On a server without the mod**, the mod falls back to `/setblock` commands, 40 per tick, so a large shape takes a while. Replies to the mod's commands stay out of chat. Replies to commands you type yourself still show.
+
+On Fabric, placing a shape in [[Axiom]] also needs Axiom's build permission. Use Axiom's **Undo** and **Redo** for those shapes.
+
+## Cushions
+
+The mod places [[cushions|Cushions]] after the blocks that hold them. In singleplayer or with Curve Generator 3.2.0 on the server, undo takes away the cushions you placed and puts back any the placement broke or replaced.
+
+If the server doesn't have Curve Generator or runs a version without cushion support, the mod uses `/summon` to place cushions. Undo uses `/kill` to remove just the cushions from that placement. It can't put back ones the placement broke. With Replace on, new cushions can overlap old ones there.
 
 ## Painted shapes
 

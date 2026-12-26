@@ -6,8 +6,10 @@
 - [[Placing and undo]]
 - [[Replace and carve]]
 - [[Hollow 3D curves]]
+- [[Cushions]]
 - [[Presets]]
 - [[Exporting to Litematica]]
+- [[Axiom]]
 
 **Painting**
 
